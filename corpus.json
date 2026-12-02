@@ -1,0 +1,21 @@
+{
+ "corpus": "pe/ucayali/acts",
+ "path": "peru/ucayali/acts",
+ "acts": 218,
+ "future_branch": "futuro",
+ "publisher": "Gobierno Regional de Ucayali",
+ "name": "Ucayali",
+ "code": "PE-UCA",
+ "language": "es",
+ "coverage": "218 acts, 218 dated versions from 2009-04-30 to 2026-08-30; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2009-04-30",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: Gobierno Regional de Ucayali.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
